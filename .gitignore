@@ -1,0 +1,5 @@
+# Local preview and QA artifacts
+*.tmp.html
+*.tmp.js
+*.tmp.png
+shot-*.png
