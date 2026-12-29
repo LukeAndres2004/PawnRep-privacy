@@ -18,7 +18,10 @@ and one small progressive-enhancement script.
 | `/contact/`        | `contact/index.html`          | Support contact card                           |
 | —                  | `assets/css/styles.css`       | Design system (tokens, layout, components)     |
 | —                  | `assets/js/main.js`           | TOC highlighting, back-to-top, mobile TOC      |
-| —                  | `assets/img/favicon.svg`      | App icon                                       |
+| —                  | `assets/img/logo.png`         | Master logo artwork (1024×1024 PNG)            |
+| —                  | `assets/img/logo-256.png`     | Header/footer brand mark (scaled from master)  |
+| —                  | `assets/img/favicon-32.png`   | Browser tab icon                               |
+| —                  | `assets/img/apple-touch-icon.png` | iOS home-screen icon                       |
 | —                  | `robots.txt`, `sitemap.xml`   | Crawler hints                                  |
 
 Every route is a directory with an `index.html`, so links work on any static

@@ -234,9 +234,15 @@ kbd {
     0 6px 16px -8px rgba(107, 138, 253, 0.9);
 }
 
-.brand__mark svg {
+.brand__mark svg,
+.brand__mark-img {
   width: 20px;
   height: 20px;
+}
+
+/* The logo PNG has a white background; multiply drops it into the tile gradient. */
+.brand__mark-img {
+  mix-blend-mode: multiply;
 }
 
 .brand__name {
