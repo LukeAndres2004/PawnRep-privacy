@@ -19,7 +19,7 @@ and one small progressive-enhancement script.
 | —                  | `assets/css/styles.css`       | Design system (tokens, layout, components)     |
 | —                  | `assets/js/main.js`           | TOC highlighting, back-to-top, mobile TOC      |
 | —                  | `assets/img/logo.png`         | Master logo artwork (1024×1024 PNG)            |
-| —                  | `assets/img/logo-256.png`     | Header/footer brand mark (scaled from master)  |
+| —                  | `assets/img/logo-mark.png`    | Header/footer brand mark (transparent, white)  |
 | —                  | `assets/img/favicon-32.png`   | Browser tab icon                               |
 | —                  | `assets/img/apple-touch-icon.png` | iOS home-screen icon                       |
 | —                  | `robots.txt`, `sitemap.xml`   | Crawler hints                                  |
